@@ -1,0 +1,8 @@
+# PostgreSQL async driver (used when DATABASE_URL starts with postgresql+asyncpg://)
+asyncpg>=0.30.0,<1
+
+# PostgreSQL sync driver (used by SQLAlchemy / Alembic for the sync engine)
+psycopg2-binary>=2.9.10,<3
+
+# Gunicorn (optional alternative to uvicorn --workers)
+gunicorn>=23.0.0,<24

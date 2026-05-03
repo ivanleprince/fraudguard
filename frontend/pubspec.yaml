@@ -1,0 +1,55 @@
+name: fraud_guard
+description: FraudGuard – Protect Rwandan MoMo users from fraud
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Navigation
+  go_router: ^14.2.0
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # HTTP client
+  dio: ^5.7.0
+
+  # Secure token storage
+  flutter_secure_storage: ^9.2.2
+
+  # Offline cache (local Hive database)
+  hive_flutter: ^1.1.0
+
+  # Biometric authentication
+  local_auth: ^2.3.0
+
+  # Share intent — receive text/numbers shared from other apps
+  receive_sharing_intent: ^1.8.0
+
+  # UI
+  google_fonts: ^6.2.1
+  cupertino_icons: ^1.0.8
+
+  # Utilities
+  intl: ^0.20.2
+
+  # Push notifications (local only — Firebase removed, needs google-services.json to re-enable)
+  flutter_local_notifications: ^18.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true          # enables flutter gen-l10n for ARB files
+  assets:
+    - assets/images/
